@@ -1,0 +1,16 @@
+package
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class armU02 extends MovieClip
+   {
+      
+      public var theColor_ccUpperMain:MovieClip;
+      
+      public function armU02()
+      {
+         super();
+      }
+   }
+}
+

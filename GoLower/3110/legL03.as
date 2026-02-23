@@ -1,0 +1,18 @@
+package
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class legL03 extends MovieClip
+   {
+      
+      public var theColor_ccFeetMain:MovieClip;
+      
+      public var theColor_ccSkinColor:MovieClip;
+      
+      public function legL03()
+      {
+         super();
+      }
+   }
+}
+

@@ -1,0 +1,17 @@
+package
+{
+   import flash.display.MovieClip;
+   import flash.display.Sprite;
+   
+   public dynamic class legU02 extends Sprite
+   {
+      
+      public var theColor_ccUpperMain:MovieClip;
+      
+      public function legU02()
+      {
+         super();
+      }
+   }
+}
+
